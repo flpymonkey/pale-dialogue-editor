@@ -41,6 +41,7 @@ export default function Home() {
         <span className={`pill ${mode}`}>
           {mode === "cloud" ? "Vercel Blob" : "Local (browser)"}
         </span>
+        <span className="mini">Vercel PR test</span>
         <div className="spacer" />
         <button className="primary" onClick={onCreate}>+ New dialogue</button>
       </div>
